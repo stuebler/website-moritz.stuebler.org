@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://moritz.stuebler.org/</loc>
+  </url>
+  <url>
+       <loc>https://moritz.stuebler.org/ueber-mich/</loc>
+  </url>
+  <url>
+       <loc>https://moritz.stuebler.org/projekte/</loc>
+  </url>
+  <url>
+       <loc>https://moritz.stuebler.org/sport/</loc>
+  </url>
+  <url>
+       <loc>https://moritz.stuebler.org/sport/urlaub-neusiedler-see</loc>
+  </url>
+  <url>
+       <loc>https://moritz.stuebler.org/projekte/home-assistant-und-pihole/</loc>
+  </url>
+  <url>
+       <loc>https://moritz.stuebler.org/projekte/openwebrx/</loc>
+  </url>
+  <url>
+       <loc>https://moritz.stuebler.org/projekte/docker/</loc>
+  </url>
+  <url>
+       <loc>https://moritz.stuebler.org/projekte/satdump/</loc>
+  </url>
+</urlset>
