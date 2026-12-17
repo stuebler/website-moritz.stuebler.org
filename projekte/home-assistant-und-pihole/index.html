@@ -18,12 +18,13 @@
 <script>
 function copyYaml() {
     const yaml = document.getElementById("yaml-code").innerText;
+    const button = event.target;
 
     navigator.clipboard.writeText(yaml).then(() => {
         button.textContent = "✓ Kopiert!";
 
         setTimeout(() => {
-            button.textContent = "📋 Erneut kopieren";
+            button.textContent = "📋 Kopieren";
         }, 2000);
     });
 }
