@@ -20,8 +20,6 @@ function copyYaml() {
     const yaml = document.getElementById("yaml-code").innerText;
 
     navigator.clipboard.writeText(yaml).then(() => {
-        const button = document.querySelector(".copy-button");
-
         button.textContent = "✓ Kopiert!";
 
         setTimeout(() => {
@@ -114,7 +112,7 @@ function copyYaml() {
 
     <div class="code-header">
         <span>YAML</span>
-        <button class="copy-button" onclick="copyYaml()">
+        <button class="button" onclick="copyYaml()">
             📋 Kopieren
         </button>
     </div>
